@@ -30,12 +30,6 @@ namespace ExempluDesign
 
         private void PanouMisiune_KeyDown(object sender, KeyEventArgs e)
         {
-            if (e.KeyCode == Keys.Escape)
-            {
-                Application.Exit();
-                return;
-            }
-
             if (e.Control && e.KeyCode == Keys.S)
             {
                 e.SuppressKeyPress = true;
